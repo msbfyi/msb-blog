@@ -1,5 +1,5 @@
 ---
-date: 2026-11-01T04:51:37Z
+date: 2026-11-08T04:55:24Z
 category: "Wishlist"
 eleventyNavigation:
     key: wishlist
@@ -7,6 +7,8 @@ eleventyNavigation:
 
 ---
 
+* [Swingtop Lighter](https://craighill.co/products/swingtop-lighter?variant=49330058428653&utm_content=52550827973140&utm_id=52550827972340_v2_s08_i97938874_af2&utm_source=ig&utm_term=52550827972340&ad_id=52550827973140&utm_medium=52550827973140&campaign_id=52550716730540&utm_campaign=52550716730540) 
+* [Best Wine Key](https://craighill.co/products/best-wine-key?variant=50742048817389&utm_content=52550827973140&utm_id=52550827972340_v2_s08_i97938874_af2&utm_source=ig&utm_term=52550827972340&ad_id=52550827973140&utm_medium=52550827973140&campaign_id=52550716730540&utm_campaign=52550716730540) 
 * [American Outlaws USMNT 26/27 Home Jersey by Nike | World Soccer Shop](https://www.worldsoccershop.com/shop/details/american-outlaws-usmnt-26-27-home-jersey-by-nike_RV7028431) 
 * [Operations (Jasper/Silver)](https://www.world.holzkern.com/en_world/operations-jasper-silver.html) 
 * [The Writing Box](https://www.galenleather.com/products/the-writing-box?%3Futm_source=ig&utm_medium=Others&utm_campaign=1+-+16%2F1%2F25_TOFU_Conversions_Writing-Box_ASC%2B_ROAS-Goal+Campaign&utm_content=005+%E2%80%93+Copy+2+%28fixed+error%29&utm_term=12%2F4%2F23_ASC%2B_Writing-Box-Conversions_Broad__7dc%2B1dv_120243706923030659&utm_id=120216973543260659&fbclid=PAaWdyZASDNNBleHRuA2FlbQEwAGFkaWQBqzEDrrbU43NydGMGYXBwX2lkDDI1NjI4MTA0MDU1OAABpw9qjCsxUKYMVtURMxDfpnZ0pcOQXVTDAIWsG_oLxo-HhxoqDLgelaXdWatN_aem_5o4uLu_ncUwn5aWsMO0gxw&utm_source=facebook&campaign_id=120216973543260659&ad_id=120243706923030659) 
@@ -30,5 +32,3 @@ eleventyNavigation:
 * [Brambletrek - Tales in the Hundred Acre Woods](https://www.backerkit.com/c/projects/crossed-paths/brambletrek-tales-in-the-Hundred-Acre-Woods?ref=bk-ads-b-03&utm_medium=paid&utm_source=ig&utm_id=120218416000160505&utm_content=120218418696840505&utm_term=120218418664440505&utm_campaign=120218416000160505&fbclid=PAZXh0bgNhZW0BMABhZGlkAasaoH9pWmkBpsGq8SM9KqRDoMxXMpLIAg8nHGkLKWZBMc-fQt3_2MHYtWG-dy4Dph54Jw_aem_0t80Uauu-gFk8CrQmbWCjg) 
 * [Brambletrek is a gorgeous, thoughtful GM-less RPG about mousefolk on a reflective quest](https://www.dicebreaker.com/games/brambletrek/news/brambletrek-rpg-backerkit-throughtful-mousefolk-adventures) 
 * [The Nikos Knife™](https://www.thenikosknife.com/products/the-nikos-knife) 
-* [Expansion MOC for set 21338 A-Frame Cabin](https://rebrickable.com/mocs/MOC-149476/Daan2703/expansion-moc-for-set-21338-a-frame-cabin/#details) 
-* [Bear's Outhouse: An Expansion for Set A-Frame Cabin, 21338](https://rebrickable.com/mocs/MOC-171699/Valnadiel/bears-outhouse-an-expansion-for-set-a-frame-cabin-21338/#details) 
