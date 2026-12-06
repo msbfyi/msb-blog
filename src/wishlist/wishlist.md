@@ -1,5 +1,5 @@
 ---
-date: 2026-11-29T06:03:35Z
+date: 2026-12-06T06:16:43Z
 category: "Wishlist"
 eleventyNavigation:
     key: wishlist
